@@ -41,7 +41,7 @@ return (
         flex-col (Mobile: Stacked vertically)
         lg:flex-row (Desktop: Side-by-side panels)
       */}
-      <div className="max-w-5xl w-full bg-white rounded-xl shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-hidden flex flex-col lg:flex-row relative z-10 lg:min-h-[600px]">
+      <div className="max-w-6xl w-full bg-white rounded-xl shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-hidden flex flex-col lg:flex-row relative z-10 lg:min-h-[600px]">
         
         {/* LEFT PANEL (Hero Image): 
           h-[350px] (Mobile: Fixed height so user can scroll down to calendar)
@@ -58,7 +58,7 @@ return (
         <div className="w-full lg:w-2/3 flex flex-col md:flex-row">
           
           {/* Calendar Grid */}
-          <div className="w-full md:w-[55%] flex flex-col justify-center">
+          <div className="w-full md:w-[65%] flex flex-col justify-center">
             <DateGrid 
               currentDate={currentDate} 
               startDate={startDate} 
@@ -73,7 +73,7 @@ return (
           </div>
 
           {/* Notes Section */}
-          <div className="w-full md:w-[45%] border-t md:border-t-0 md:border-l border-gray-200">
+          <div className="w-full md:w-[35%] border-t md:border-t-0 md:border-l border-gray-200">
             <NotePad 
               monthNotesDict={monthNotesDict}
               setMonthNotesDict={setMonthNotesDict}
