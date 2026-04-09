@@ -42,7 +42,7 @@ To get this project up and running on your local machine, follow these steps:
 **1. Clone the repository:**
 ```bash
 git clone https://github.com/Nightmare21-HR/Calendar-Frontend.git
-cd superhero-calendar
+cd Calendar-Frontend
 ```
 
 **2. Install the dependencies:**
