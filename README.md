@@ -2,8 +2,7 @@
 
 A highly dynamic, fully responsive calendar application built as a frontend engineering challenge. This project combines complex interactive state management with high-performance CSS animations to create a thematic, engaging user experience.
 
-**Live Demo:** [Insert Your Vercel Link Here]  
-**Video Walkthrough:** [Insert Your Loom/YouTube Link Here]
+
 
 ---
 
