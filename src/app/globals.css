@@ -18,7 +18,90 @@
     --foreground: #ededed;
   }
 }
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Spider-Man Webs (Thicker, brighter white) */
+@keyframes shootWeb {
+  0% { width: 0vw; opacity: 1; }
+  50% { width: 150vw; opacity: 1; }
+  100% { width: 150vw; opacity: 0; }
+}
 
+/* Batman Rain (Heavier, more visible streaks) */
+@keyframes fallRain {
+  0% { transform: translateY(-10vh); opacity: 0; }
+  10% { opacity: 0.8; }
+  90% { opacity: 0.8; }
+  100% { transform: translateY(110vh); opacity: 0; }
+}
+
+/* Thor Lightning (Harsh, sudden flashes) */
+/* Thor Lightning (Realistic double-strobe flash) */
+@keyframes lightning {
+  0%, 91%, 93%, 95%, 100% { opacity: 0; filter: brightness(1); }
+  92% { opacity: 1; filter: brightness(2); }
+  94% { opacity: 0.8; filter: brightness(1.5); }
+}
+/* The Flash / Superman Streaks (Added heavy neon glow) */
+@keyframes speedForce {
+  0% { transform: translateX(-30vw); opacity: 0; }
+  10% { opacity: 1; box-shadow: 0 0 20px currentColor; }
+  90% { opacity: 1; box-shadow: 0 0 20px currentColor; }
+  100% { transform: translateX(130vw); opacity: 0; }
+}
+
+/* Doctor Strange / Hulk (Brighter, glowing orbs) */
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 0; }
+  20% { opacity: 1; box-shadow: 0 0 15px currentColor; }
+  80% { opacity: 0.8; box-shadow: 0 0 15px currentColor; }
+  100% { transform: translateY(-120vh) scale(0.5); opacity: 0; }
+}
+/* Wonder Woman Sword Strikes (Rapid, glowing metallic slashes) */
+@keyframes amazonStrike {
+  0% { 
+    width: 0vw; 
+    opacity: 1; 
+    box-shadow: 0 0 10px #fcd34d, 0 0 20px #e2e8f0; 
+  }
+  30% { 
+    width: 150vw; 
+    opacity: 1; 
+    box-shadow: 0 0 30px #fcd34d, 0 0 40px #ffffff; 
+  }
+  100% { 
+    width: 150vw; 
+    opacity: 0; 
+  }
+}
+/* The Multiverse Shifting Gradient */
+.bg-hero-mix {
+  background: linear-gradient(-45deg, #ef4444, #3b82f6, #eab308, #22c55e, #a855f7);
+  background-size: 400% 400%;
+  animation: heroMix 12s ease infinite;
+}
+
+@keyframes heroMix {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Classic Comic Book Halftone Dots */
+.comic-halftone {
+  background-image: radial-gradient(rgba(0,0,0,0.2) 20%, transparent 20%),
+                    radial-gradient(rgba(0,0,0,0.2) 20%, transparent 20%);
+  background-position: 0 0, 4px 4px;
+  background-size: 8px 8px;
+}
 body {
   background: var(--background);
   color: var(--foreground);
